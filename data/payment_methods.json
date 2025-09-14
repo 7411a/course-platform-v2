@@ -1,0 +1,28 @@
+[
+  {
+    "id": "1757652099805",
+    "name": "ໂອນເງິນຜ່ານທະນາຄານ",
+    "type": "bank_transfer",
+    "accountName": "JOHNNY KEOPASERT",
+    "accountNumber": "1234567788",
+    "bankName": "ທະນາຄານການຄ້າຕ່າງປະເທດ (ກີບ)",
+    "qrCodeImage": "/uploads/qr-codes/qr-1757656940485.png",
+    "instructions": "",
+    "isActive": true,
+    "createdAt": "2025-09-12T04:41:39.805Z",
+    "updatedAt": "2025-09-12T06:02:21.889Z"
+  },
+  {
+    "id": "1757652174268",
+    "name": "ໂອນເງິນຜ່ານທະນາຄານ",
+    "type": "qr_code",
+    "accountName": "JOHNNY KEOPASERT",
+    "accountNumber": "13456789",
+    "bankName": "ທະນາຄານການຄ້າຕ່າງປະເທດ (ບາດ)",
+    "qrCodeImage": "/uploads/qr-codes/qr-1757656933388.png",
+    "instructions": "",
+    "isActive": true,
+    "createdAt": "2025-09-12T04:42:54.268Z",
+    "updatedAt": "2025-09-12T06:02:14.923Z"
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "hero": {
+    "title": "ສູນກາງການຮຽນຮູ້ທີ່ທັນສະໄໝ",
+    "titleHighlights": {
+      "highlight1": "ສູນກາງ",
+      "highlight1Color": "text-primary-600",
+      "highlight2": "ທັນສະໄໝ",
+      "highlight2Color": "text-accent-500"
+    },
+    "subtitle": "ຄົ້ນພົບຄອດສ໌ການຮຽນຮູ້ທີ່ມີຄຸນນະພາບສູງ ພັດທະນາທັກສະ ແລະ ປ່ຽນແປງອະນາຄົດຂອງທ່ານໃຫ້ດີຂຶ້ນ",
+    "buttons": {
+      "primary": {
+        "text": "ເລີ່ມຮຽນຮູ້",
+        "link": "/courses",
+        "color": "primary"
+      },
+      "secondary": {
+        "text": "ເບິ່ງຄອດສ໌",
+        "link": "/courses/search"
+      }
+    }
+  },
+  "featuredSection": {
+    "title": "ຄອດສ໌ແນະນຳ",
+    "items": []
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "ການພັດທະນາເວັບ",
+      "icon": "💻",
+      "description": "HTML, CSS, JavaScript, React, Vue",
+      "courseCount": 24,
+      "color": "bg-blue-50 text-blue-600"
+    }
+  ],
+  "stats": {
+    "students": "2,500+",
+    "courses": "150+",
+    "instructors": "45+",
+    "completionRate": "94%"
+  },
+  "testimonials": [],
+  "contact": {
+    "phone": "+856 20 12345678",
+    "email": "info@coursehubpro.com",
+    "address": "ວຽງຈັນ, ສປປ ລາວ"
+  },
+  "social": {
+    "facebook": "https://facebook.com/coursehubpro",
+    "instagram": "https://instagram.com/coursehubpro",
+    "youtube": "https://youtube.com/coursehubpro"
+  }
+}
